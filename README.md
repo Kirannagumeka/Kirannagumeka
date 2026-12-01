@@ -46,8 +46,6 @@ I'm an analytical, detail-oriented professional with an M.S. in Business Analyti
 
 - 💼 LinkedIn: [linkedin.com/in/kiran-nagu-meka-11309a346](https://linkedin.com/in/kiran-nagu-meka-11309a346)
 - ✉️ Email: kirannagumeka04@gmail.com
-- 🌐 Portfolio: https://kirannagumeka.github.io
-
 ---
 
 *Open to entry-level opportunities in business analysis, data analytics, GRC, and cloud security (remote or hybrid, US).*
